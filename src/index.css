@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-blue: #0A1F3D;
+  --color-twilight-blue: #1E3A5F;
+  --color-royal-gold: #D4A84B;
+  --color-gold-bright: #E8C26E;
+  --color-ivory: #F8F4ED;
+
+  --font-title: "DM Serif Display", serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-tagline: "Cormorant Garamond", serif;
+}
+
+/* Custom transitions and animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(212, 168, 75, 0.4), inset 0 0 10px rgba(212, 168, 75, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(232, 194, 110, 0.7), inset 0 0 15px rgba(232, 194, 110, 0.4);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+/* Custom Base Styles */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0A1F3D;
+  color: #F8F4ED;
+  overflow-x: hidden;
+  font-family: "Instrument Sans", sans-serif;
+}

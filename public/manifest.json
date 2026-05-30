@@ -1,0 +1,17 @@
+{
+  "short_name": "LUMIO",
+  "name": "LUMIO · Engleză pentru Copii",
+  "description": "Engleza care crește cu copilul tău. De la primele cuvinte la conversații avansate.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A1F3D",
+  "theme_color": "#0A1F3D",
+  "display": "standalone",
+  "orientation": "portrait"
+}
